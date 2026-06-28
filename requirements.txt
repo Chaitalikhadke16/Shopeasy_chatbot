@@ -1,0 +1,14 @@
+# requirements.txt
+# -----------------
+# This chatbot uses ONLY Python built-in modules:
+#   - re  (for keyword matching)
+#   - sys (for exit handling)
+#
+# NO extra packages needed to install!
+# Just Python 3.x is enough.
+#
+# To run the chatbot:
+#   python chatbot.py
+#
+# To run the tests:
+#   python test_chatbot.py
